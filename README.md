@@ -1,6 +1,12 @@
 # Headshot Prompt Builder
 
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-active-success)
+![Made with Love](https://img.shields.io/badge/made%20with-%E2%9D%A4-red)
+
 A small Python tool that generates structured, reusable prompts for professional-style headshots (Bond-inspired, broadcast-friendly, logo-aware).
+
 
 ## Example Output
 
